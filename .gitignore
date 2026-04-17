@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+bsl_env/
+
+# Dataset (VERY IMPORTANT)
+Alphabet_data
+dataset_videos/
+dataset/
+clips_3sec/
+MP_Data
+
+# Model files
+*.h5
+*.keras
+*.pt
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
