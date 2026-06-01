@@ -7,7 +7,7 @@ venv/
 bsl_env/
 
 # Dataset (VERY IMPORTANT)
-Alphabet_data
+asl_alphabet
 dataset_videos/
 dataset/
 clips_3sec/
@@ -17,10 +17,11 @@ MP_Data
 *.h5
 *.keras
 *.pt
-
+*.pkl
 # Logs
 *.log
 
+Logs
 # System files
 .DS_Store
 Thumbs.db
