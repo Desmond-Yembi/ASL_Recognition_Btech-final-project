@@ -7,7 +7,7 @@
 
 **Comparative Evaluation of LSTM and GRU Architectures for Multimodal American Sign Language Recognition Using MediaPipe Landmark Features**
 
-Final year project in Data Science, [Your University], [Year]. Supervisor: [Supervisor Name].
+Final year project in Data Science, University of Bamenda, 2026. Supervisor: Prof Mekam Pouatcha.
 
 ![Demo](assets/demo.gif)
 *[Add a short demo GIF or link to a demo video here.]*
@@ -29,7 +29,6 @@ This project recognises American Sign Language (ASL) using hand, face, and body 
 
 ## Key Results
 
-> Replace every `[X]` with the numbers from your notebooks.
 
 | Model | Task | Test accuracy | Macro F1 | Parameters | Epochs to converge |
 |---|---|---|---|---|---|
@@ -123,7 +122,6 @@ LSTM and GRU use the same layout. Only the recurrent layer type changes, so the 
 
 ## Results
 
-> Add your figures to `assets/` and link them here.
 
 ### Alphabet
 
